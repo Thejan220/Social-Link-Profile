@@ -1,0 +1,92 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+/*Define root variables for color */
+
+:root{
+    --yellow:hsl(75, 94%, 57%);
+    --white: hsl(0, 0%, 100%);
+    --grey: hsl(0, 0%, 20%);
+    --darkgrey: hsl(0, 0%, 12%);
+    --offblack: hsl(0, 0%, 8%);
+
+}
+
+/*Reset default margin, padding, box sizing for all elements */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Apply css to body */
+
+body{
+    font-family: "Inter", sans-serif;
+    max-width: 100%;
+    background-color: var(--offblack);
+    text-align: center;
+    
+}
+
+/* Styling for the main content area */
+
+main{
+    width: 340px;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    margin: 25px auto;
+    
+}
+
+.main-content{
+    background-color: var(--darkgrey);
+    border-radius: 1rem;
+    padding: 28px 32px;
+   
+}
+
+.contact-info img{
+    border-radius: 100%;
+    max-height: 100px;
+
+}
+
+.contact-info h1{
+    color: var(--white);
+    margin: 15px 0 0;
+}
+
+.contact-info h3{
+    color: var(--yellow);
+    margin: 5px;
+
+}
+
+.contact-info p{
+    color: var(--white);
+    margin: 30px;
+}
+
+
+/*Styling social media links */
+
+.social-media-section a{
+    display: block;
+    margin: 20px;
+    padding: 10px;
+    color: var(--white);
+    background-color: var(--grey);
+    border-radius: 1rem;
+
+}
+
+/*Apply hover */
+
+.social-media-section a:hover{
+    background-color: var(--yellow);
+    color: var(--offblack);
+    transition: 0.1ms;
+}
